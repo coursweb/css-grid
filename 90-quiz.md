@@ -62,7 +62,7 @@ Vous trouvez ces questions [aussi dans Kahoot](https://create.kahoot.it/share/cs
 
 <details>
   <summary>Voir la réponse</summary>
-  <p>Faux. Les CSS a été créé en 1996, et le module Grid Layout est utilisable depuis 2017.</p>
+  <p>Faux. Le CSS a été créé en 1996, et le module Grid Layout est utilisable depuis 2017.</p>
 </details>
 
 ---
